@@ -5,6 +5,7 @@ using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaBuilderPattern;
 using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaDecoratorPattern;
 using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaFacadePattern;
 using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaFactoryPattern;
+using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaObserverPattens;
 using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaSingletonPattern;
 
 //AulaBuilderPattern.executar();
@@ -12,4 +13,5 @@ using Estudo.Pos.ArquiteturaDotNet.DesignPatterns.AulaSingletonPattern;
 //AulaSingletonPattern.executar();
 //AulaAdapterPattern.executar();
 //AulaDecoratorPattern.executar();
-AulaFacadePattern.executar();
+// AulaFacadePattern.executar();
+AulaObserverPattens.executar();
