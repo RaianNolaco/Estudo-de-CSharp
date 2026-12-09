@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploParams
     {
         public static void Executar()
         {
+            // As três chamadas somam os mesmos números com formas diferentes de passar argumentos.
             double soma1 = CalcErrada.Soma(3,2,5);
             double soma2 = CalcSemParams.Soma(new double[]{ 3, 2, 5 });
             double soma3 = CalcCerta.Soma(3, 2, 5);

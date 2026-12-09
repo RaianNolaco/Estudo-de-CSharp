@@ -21,6 +21,7 @@ namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploUpDonwCast
             InterestRate = interestRate;
         }
 
+        // A poupança acrescenta a operação de aplicar juros ao saldo.
         public void UpDateBalance()
         {
             Balance += Balance * InterestRate;

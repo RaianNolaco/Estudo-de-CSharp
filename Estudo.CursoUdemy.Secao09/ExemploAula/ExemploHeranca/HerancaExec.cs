@@ -16,6 +16,7 @@
 
             Console.WriteLine("Conta B:" + contaB.Balance);
 
+            // BusinessAccount usa o mesmo método de depósito definido em Account.
             contaB.Deposit(100);
 
             Console.WriteLine("Conta B:" + contaB.Balance);

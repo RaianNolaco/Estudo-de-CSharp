@@ -21,6 +21,7 @@ namespace Estudo.CursoUdemy.Secao9.ExemploAula.Enumeracao
 
             Console.WriteLine(order);
 
+            // ToString obtém o nome do estado. Enum.Parse interpreta um nome e produz o valor do enum.
             string txt = OrderStatus.PendingPayment.ToString();
 
             Console.WriteLine(txt);

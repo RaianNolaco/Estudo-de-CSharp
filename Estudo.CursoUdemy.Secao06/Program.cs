@@ -40,6 +40,7 @@ namespace Estudo.CursoUdemy.Secao6
 
                 //ExecHotel.Executar();
                 //ExecFuncionario.Executar();
+                // Este é o exercício ativo. As outras chamadas do programa servem para alternar exemplos.
                 ExecMatrizExercicio.Executar();
 
 

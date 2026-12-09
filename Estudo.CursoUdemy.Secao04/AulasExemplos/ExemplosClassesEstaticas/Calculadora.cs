@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemplosClassesEstaticas
 {
+    // A classe reúne cálculos que recebem o raio e podem ser chamados sem criar objetos.
     public static class Calculadora
     {
         public static double PI = 3.14;

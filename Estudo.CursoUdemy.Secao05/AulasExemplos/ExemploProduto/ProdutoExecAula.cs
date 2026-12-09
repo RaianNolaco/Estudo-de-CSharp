@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.POO_2.AulasExemplos.ExemploProduto
     class ProdutoExecAula
     {
         //Encapsulamento
+        // O trecho comentado registra a versão que preenchia os dados após criar o produto.
         public static void ProdutoAntigoo()
         {
             /* Produto p = new Produto();
@@ -53,6 +54,7 @@ namespace Estudo.CursoUdemy.POO_2.AulasExemplos.ExemploProduto
             Console.Write("Quantidade: ");
             int quantidade = Convert.ToInt32(Console.ReadLine());
 
+            // O construtor recebe os três dados necessários para criar o produto.
             Produto p = new Produto(nome, preco, quantidade);
 
             Console.WriteLine("Dados do produto: " + p);
@@ -68,6 +70,7 @@ namespace Estudo.CursoUdemy.POO_2.AulasExemplos.ExemploProduto
             Console.WriteLine("Dados atualizados: " + p);
         }
 
+        // O exemplo comentado mostra uma antiga chamada com dois argumentos.
         public static void Aula52()
         {
 
@@ -94,6 +97,7 @@ namespace Estudo.CursoUdemy.POO_2.AulasExemplos.ExemploProduto
             //Console.WriteLine("Dados atualizados: " + p);
         }
 
+        // O exemplo comentado mostra a sintaxe de um inicializador de objeto.
         public static void Aula53()
         {
             //Produto p = new Produto()
@@ -116,6 +120,7 @@ namespace Estudo.CursoUdemy.POO_2.AulasExemplos.ExemploProduto
             //Console.WriteLine("Dados atualizados: " + p);
         }
 
+        // Demonstra como a propriedade pública Nome controla o acesso ao campo privado.
         public static void Aula55()
         {
 

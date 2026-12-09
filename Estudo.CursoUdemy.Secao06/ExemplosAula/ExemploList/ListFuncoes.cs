@@ -51,6 +51,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploList
 
             Console.WriteLine("\nUsando list.Count: " + nomes.Count());
 
+            // Find e FindLast devolvem elementos. As variantes com Index devolvem posições ou -1.
             string find = nomes.Find(x => x[0] == 'N');
             Console.WriteLine("\nUsando list.Find | primeiro com N: " + find);
 
@@ -63,6 +64,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploList
             int findLastIndex = nomes.FindLastIndex(x => x[0] == 'N');
             Console.WriteLine("\nUsando list.FindLastIndex | posição da ultima ocorrencia com N: "+ findLastIndex);
 
+            // O filtro usa Length == 6 e reúne todos os nomes com seis caracteres.
             List<string> nomesCom5Letras = nomes.FindAll(x => x.Length == 6);
             Console.WriteLine("\nUsando list.FindAll | pegando nomes que possuam 6 letras: \n");
             foreach (var item in nomesCom5Letras)
@@ -70,6 +72,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploList
                 Console.WriteLine(item);
             }
 
+            // A remoção pode buscar um valor, aplicar um teste ou usar índices.
             nomes.Remove("Naruto");
             Console.WriteLine("\nUsando list.Remove | removendo o naruto: \n");
             foreach (var item in nomes)

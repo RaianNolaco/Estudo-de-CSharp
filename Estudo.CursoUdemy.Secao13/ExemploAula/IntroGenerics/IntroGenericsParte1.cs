@@ -12,6 +12,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.IntroGenerics
     {
         public static void executar()
         {
+            // O argumento de tipo int define quais valores esta instância aceita.
             PrintServiceGeneric<int> print = new PrintServiceGeneric<int>();
 
             Console.Write("How many values? ");
@@ -25,12 +26,14 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.IntroGenerics
             print.print();
             print.first();
 
+            // A mesma classe é usada com um vetor de strings nesta instância.
             PrintServiceGeneric<string> printString = new PrintServiceGeneric<string>();
 
             Console.Write("How many values? ");
             int qntValues2 = Convert.ToInt32(Console.ReadLine());
 
             for (int i = 0; i < qntValues; i++) {
+                // Este laço usa qntValues da primeira leitura, embora o programa peça uma segunda quantidade.
                 string value = Console.ReadLine();
                 printString.addValue(value);
             }

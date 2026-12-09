@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_02.Ent
 {
     public  class Comment
     {
+        // O comentário mantém o texto que será exibido junto da publicação.
         public string Text { get; set; }
 
         public Comment()

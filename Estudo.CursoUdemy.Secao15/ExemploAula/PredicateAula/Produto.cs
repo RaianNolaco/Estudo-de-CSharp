@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.PredicateAula
     {
         public string Nome;
         public double Preco;
+        // Preço e quantidade são os campos que os filtros usam para testar o produto.
         public int Quantidade;
 
         public Produto(string nome, double preco, int quantidade)

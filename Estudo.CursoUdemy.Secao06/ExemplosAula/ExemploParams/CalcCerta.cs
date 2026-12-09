@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploParms
 {
     class CalcCerta
     {
+        // params permite receber vários inteiros separados por vírgula como um vetor.
         public static double Soma(params int[] numbers)
         {
             int sum = 0;

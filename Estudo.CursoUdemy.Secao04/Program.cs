@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.POO_1
         {
             while (true)
             {
+                // O ponto de entrada repete o exercício do conversor de moeda.
                 ExecultorExercicios.ConversorMoeda();
                 Console.WriteLine("\n=====================================================================================\n");
             } 

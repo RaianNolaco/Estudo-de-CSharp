@@ -16,6 +16,7 @@
 
         public double totalValue()
         {
+            // O valor de um contrato combina o preço por hora e o número de horas.
             return ValuePerHour * Hours;
         }
     }

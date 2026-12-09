@@ -14,10 +14,12 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploBoxingUnboxing
             Console.WriteLine(x);
 
             //boxing 
+            // Boxing coloca uma cópia do inteiro em um objeto.
             object obj = x;
             Console.WriteLine(obj);
 
             //Unboxing
+            // Unboxing recupera o valor usando o tipo original que foi encapsulado.
             int y = (int)obj;
             Console.WriteLine(y);
         }

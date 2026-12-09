@@ -15,15 +15,18 @@ namespace Estudo.CursoUdemy.Secao12.ExemploAula
 
             try
             {
+                // O bloco using fecha o leitor ao sair, inclusive se ocorrer um erro.
                 using (StreamReader sr = File.OpenText(path))
                 {
                     List<Funcionario> list = new List<Funcionario>();
 
+                    // Cada linha do arquivo é usada para criar um funcionário.
                     while (!sr.EndOfStream)
                     {
                         list.Add(new Funcionario(sr.ReadLine()));
                     }
 
+                    // Sort chama CompareTo para decidir a ordem dos funcionários.
                     list.Sort();
 
                     foreach (Funcionario item in list)

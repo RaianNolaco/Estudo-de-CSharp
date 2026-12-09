@@ -12,12 +12,14 @@
         {
             Quantity = quantity;
             Product = product;
+            // O item copia o preço do produto no momento de sua criação.
             Price = Product.Price;
         }
 
 
         public double subTotal()
         {
+            // O subtotal multiplica a quantidade pelo preço unitário guardado no item.
             return Quantity * Price;
         }
 

@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploIfTernario
             Console.WriteLine("Você é homen ou mulher? 1 - Homen/2 - Mulher");
             int x = int.Parse(Console.ReadLine());
 
+            // O operador ?: escolhe a primeira expressão se o teste for verdadeiro e a segunda nos demais casos.
             string sexo = (x == 1) ? "Homen" : "Mulher";
 
             Console.WriteLine("Quantos anos vc tem?");

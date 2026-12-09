@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploParms
 {
     class CalcSemParams
     {
+        // O parâmetro é um vetor comum e a chamada precisa fornecer esse vetor.
         public static double Soma(double[] numbers)
         {
             double sum = 0;

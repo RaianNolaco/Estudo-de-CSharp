@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos.Exercicios_Classes_Estatic
 
         public static double DolarParaReal(double cotacaoDolar, double qnt)
         {
+            // Converte o valor em reais e acrescenta 6% de IOF ao total.
             double calc = cotacaoDolar * qnt;
             calc += calc * Iof;
             return calc;

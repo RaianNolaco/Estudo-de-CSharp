@@ -19,6 +19,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExercicoListas
             Salario = salario;
         }
 
+        // O método converte a porcentagem em uma fração do salário e soma o reajuste.
         public void AumentarSalario(double porcentagem)
         {
             Salario += Salario * (porcentagem/100); 

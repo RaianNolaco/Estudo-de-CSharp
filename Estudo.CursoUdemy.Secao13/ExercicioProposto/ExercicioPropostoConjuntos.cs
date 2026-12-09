@@ -14,6 +14,7 @@ namespace Estudo.CursoUdemy.Secao13.ExercicioProposto
             var listaCursoB = perguntaAlunos("B");
             var listaCursoC = perguntaAlunos("C");
 
+            // Union combina as listas e elimina IDs repetidos antes da contagem final.
             var listAB = listaCursoA.Union(listaCursoB);
             var listABC= listAB.Union(listaCursoC);
             var qntTotal = listABC.Count();

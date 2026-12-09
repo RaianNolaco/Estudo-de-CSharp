@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTime_II
             DateTime d0 = new DateTime(2002,11,11,00,01,30, 300);
 
             Console.WriteLine(d0);
+            // As propriedades separam os componentes do valor, como dia, hora e minuto.
             Console.WriteLine("Dia: " + d0.Day);
             Console.WriteLine("Dia da semana: " + d0.DayOfWeek);
             Console.WriteLine("Dia do ano: " + d0.DayOfYear);
@@ -30,14 +31,17 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTime_II
 
             Console.WriteLine(d0.ToLongDateString());
             Console.WriteLine(d0.ToLongTimeString());
+            // Os formatos curtos e longos usam a cultura atual.
             Console.WriteLine(d0.ToShortDateString());
             Console.WriteLine(d0.ToShortTimeString());
             Console.WriteLine(d0.ToString());
 
+            // No formato personalizado, MM representa mês e mm representa minuto.
             Console.WriteLine(d0.ToString("yyyy/mm/dd  HH:mm:ss"));
             Console.WriteLine(d0);
 
 
+            // As operações Add retornam uma nova data. Subtract entre duas datas resulta em um TimeSpan.
             Console.WriteLine("Adicionando 2 horas: " + d0.AddHours(2));
             Console.WriteLine("Adicionar 30 minutos: " + d0.AddMinutes(30));
 

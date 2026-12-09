@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.POO_2
         {
             while (true)
             {
+                // O ponto de entrada executa o exercício de conta bancária a cada volta do laço.
                 ExercicosExec.exercico();
                 Console.WriteLine("\n=============================================================\n");
                 Console.ReadLine();

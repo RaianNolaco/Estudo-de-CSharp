@@ -15,6 +15,7 @@ namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploSobreposicaoEtc
             SavingsAccout sacc1 = new SavingsAccout(1003, "Maria", 500, 0.01);
             
 
+            // A implementação executada depende do tipo real do objeto, inclusive quando a variável é Account.
             acc1.Withdraw(10);
             acc2.Withdraw(10);
             sacc1.Withdraw(10);

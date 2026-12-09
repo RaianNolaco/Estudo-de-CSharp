@@ -38,11 +38,13 @@ namespace Estudo.CursoUdemy.Secao13.ExercicioProposto
                 {
                     while (!sr.EndOfStream)
                     {
+                        // Cada linha guarda um candidato e sua quantidade de votos, separados por vírgula.
                         string[] keyValue = sr.ReadLine().Split(",");
 
                         string key = keyValue[0];
                         int value = int.Parse(keyValue[1]);
 
+                        // O nome é a chave. Ocorrências repetidas acumulam votos no mesmo valor.
                         if (votos.ContainsKey(key))
                         {
                             votos[key] += value;

@@ -25,6 +25,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExercicoListas
                     Console.Write("Digite o Id do funcionario: ");
                     id = int.Parse(Console.ReadLine());
 
+                    // FindIndex devolve -1 se o identificador ainda está disponível.
                     if((funcionarios.FindIndex(x => x.Id == id) == -1))
                     {
                         break;
@@ -55,6 +56,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExercicoListas
             {
                 Console.Write("\nDigite o Id do funcionario que você deseja fazer o aumento no salario: ");
                 int idAumento = int.Parse(Console.ReadLine());
+                // A busca localiza a posição do funcionário antes de chamar o reajuste.
                 posicaoAumento = funcionarios.FindLastIndex(x => x.Id == idAumento);
 
                 if (!(posicaoAumento < 0))

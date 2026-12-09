@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashCodeEquals
         public string Name { get; set; }
         public string Email { get; set; }
 
+        // Neste modelo, dois clientes são iguais quando têm o mesmo e-mail.
         public override bool Equals(object? obj)
         {
             if (!(obj is Client))
@@ -21,6 +22,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashCodeEquals
             return result;
         }
 
+        // O hash usa o mesmo dado usado na igualdade, para clientes iguais terem o mesmo hash.
         public override int GetHashCode()
         {
             return Email.GetHashCode();

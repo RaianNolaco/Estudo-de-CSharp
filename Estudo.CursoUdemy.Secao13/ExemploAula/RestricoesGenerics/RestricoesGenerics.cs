@@ -23,6 +23,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.RestricoesGenerics
 
             CalculationService calculationService = new CalculationService();
 
+            // O compilador infere T como int pelo tipo da lista passada ao método.
             int max = calculationService.Max(lista);
 
             Console.WriteLine("Max:");

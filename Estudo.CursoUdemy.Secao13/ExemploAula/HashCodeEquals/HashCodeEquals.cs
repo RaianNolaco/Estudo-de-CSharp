@@ -17,6 +17,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashCodeEquals
             var c = "maria";
             var d = "alex";
 
+            // O hash pode ajudar a localizar candidatos. Equals decide se os valores são iguais.
             Console.WriteLine(a.GetHashCode());
             Console.WriteLine(b.GetHashCode());
             Console.WriteLine(c.GetHashCode());
@@ -53,6 +54,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashCodeEquals
                 Email = $"{a}@gmail.com",
             };
 
+            // As comparações mostram que o e-mail determina a igualdade dos clientes.
             Console.WriteLine(cliente1.Equals(cliente2));
             Console.WriteLine(cliente1.Equals(cliente3));
             Console.WriteLine(cliente2.Equals(cliente4));

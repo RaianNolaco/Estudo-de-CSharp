@@ -12,6 +12,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_01.Ent
 
         public Departament Departament { get; set; }
 
+        // Um trabalhador mantém sua própria lista de contratos por hora.
         private List<HourContract> Contracts { get; set; } = new List<HourContract>();
 
 
@@ -35,6 +36,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_01.Ent
             Contracts.Remove(contract);
         }
 
+        // O cálculo parte do salário-base e inclui contratos do mês e ano solicitados.
         public double income(int month, int year)
         {
             double sum = BaseSalary;

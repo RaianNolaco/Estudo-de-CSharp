@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploSwitchCase
             Console.WriteLine("Digite um numero de 0 a 10");
             int i = int.Parse(Console.ReadLine());
 
+            // Cada case atende a um valor de entrada. default cobre os demais valores.
             switch (i)
             {
                 case 0:

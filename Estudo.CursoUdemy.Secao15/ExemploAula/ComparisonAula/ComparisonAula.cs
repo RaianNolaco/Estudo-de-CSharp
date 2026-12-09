@@ -17,6 +17,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.ComparisonAula
             list.Add(new Product("Notebook", 1200.00));
             list.Add(new Product("Tablet",450.00));
 
+            // Comparison recebe dois produtos e devolve um inteiro indicando a ordem entre eles.
             Comparison<Product> comp = CompareProductPrice;
             Comparison<Product> compComLamda = (p1, p2) => p1.Name.ToUpper().CompareTo(p2.Name.ToUpper());
             
@@ -30,6 +31,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.ComparisonAula
             // usando uma variavel para guardar o metodo
             Console.WriteLine("===================");
 
+            // A lista é reordenada no lugar usando o preço como critério.
             list.Sort(comp);
             foreach (Product p in list)
             {
@@ -39,6 +41,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.ComparisonAula
             Console.WriteLine("===================");
 
             // usando uma variavel com uma expressão lambda
+            // A comparação por nome usa uma lambda armazenada em variável.
             list.Sort(compComLamda);
             foreach (Product p in list)
             {

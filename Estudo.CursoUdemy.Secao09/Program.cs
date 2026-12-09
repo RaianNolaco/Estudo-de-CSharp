@@ -11,6 +11,7 @@ while (true)
 
     //HerancaExec.Executar();
     //UpDonwCastExec.Executar();
+    // O exemplo ativo compara o saque da conta base com o saque sobrescrito da poupança.
     SobreposicaoEtc.Executar();   
 
 

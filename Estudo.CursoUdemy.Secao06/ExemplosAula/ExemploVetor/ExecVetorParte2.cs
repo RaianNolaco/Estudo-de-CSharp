@@ -14,6 +14,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploVetor
             Console.Write("Digite a quantidade de itens: ");
             int qnt = int.Parse(Console.ReadLine());
 
+            // Criar o vetor reserva posições. Cada objeto Produto é criado ao preencher uma posição.
             Produto[] produtos = new Produto[qnt];
             double soma = 0;
  

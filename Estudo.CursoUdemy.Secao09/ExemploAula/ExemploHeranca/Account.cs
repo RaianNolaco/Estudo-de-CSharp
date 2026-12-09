@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploHeranca
     {
         public int Number { get; protected set; }
         public string Holder { get; protected set; }
+        // protected set permite alterar o saldo em Account e em classes derivadas.
         public double Balance { get; protected set; }
 
         public Account() { }

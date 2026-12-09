@@ -18,6 +18,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.AulaFunc
 
 
 
+            // Func recebe um produto e retorna uma string. Select aplica essa função à sequência.
             Func<ProdutoFunc, string> NomesUpper = UpperNome;
             var listNomesUpper = produtosList.Select(NomesUpper).ToList();
             listNomesUpper.ForEach(Console.WriteLine);
@@ -25,11 +26,13 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.AulaFunc
             Console.WriteLine("===========================");
 
             Func<ProdutoFunc, string> listNomesUpperLambdaDelegate = p => p.Nome.ToUpper();
+            // Aqui a seleção usa NomesUpper novamente. A lambda armazenada acima fica sem uso neste trecho.
             var listNomesUpper2 = produtosList.Select(NomesUpper).ToList();
             listNomesUpper.ForEach(Console.WriteLine);
 
             Console.WriteLine("===========================");
 
+            // A lambda passada diretamente a Select projeta os nomes em maiúsculas.
             var listNomesUpperLambda = produtosList.Select(p => p.Nome.ToUpper()).ToList();
             listNomesUpperLambda.ForEach(Console.WriteLine);
 

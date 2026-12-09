@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploVar
         public static void Executar()
         {
             var x = 20;
+            // O compilador infere double a partir do valor 3.2 e mantém esse tipo para y.
             var y = 3.2;
             var z = "Bom dia";
 

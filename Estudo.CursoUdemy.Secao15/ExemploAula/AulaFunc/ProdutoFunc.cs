@@ -9,6 +9,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.AulaFunc
 {
     public class ProdutoFunc
     {
+        // O nome é o valor extraído por Select para formar a sequência de strings.
         public string Nome;
         public double Preco;
         public int Quantidade;

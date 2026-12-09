@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.DictionaryESortedDictionary
     {
         public static void executar()
         {
+            // Este exemplo usa Dictionary para associar uma chave textual a cada valor.
             Dictionary<string, string> cookies = new Dictionary<string, string>();
 
             cookies.Add("nome","viper");
@@ -26,12 +27,14 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.DictionaryESortedDictionary
                 Console.WriteLine();
             }
 
+            // O indexador atualiza o valor de uma chave existente ou inclui uma chave nova.
             cookies["phone"] = "22222222";
             Console.WriteLine(cookies["phone"]);
 
 
             cookies.Remove("phone");
 
+            // ContainsKey verifica se o acesso pelo indexador é possível depois da remoção.
             if (cookies.ContainsKey("phone"))
             {
                 Console.WriteLine(cookies["phone"]);

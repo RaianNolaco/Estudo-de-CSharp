@@ -15,6 +15,7 @@
             LoanLimit = loanLimit;
         }
         
+        // O empréstimo pertence à conta empresarial. O saque desta classe é herdado de Account.
         public void loan(double amount)
         {
             if (amount <= LoanLimit)

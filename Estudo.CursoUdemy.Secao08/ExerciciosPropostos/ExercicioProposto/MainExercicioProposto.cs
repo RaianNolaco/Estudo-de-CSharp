@@ -21,6 +21,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioProposto
             Console.Write("Birth data (DD/MM/YYYY): ");
             DateTime Birthday = DateTime.Parse(Console.ReadLine());
 
+            // O cliente foi criado com os dados coletados e o status será lido separadamente.
             Client cliente = new Client(name,email,Birthday);
 
             Console.WriteLine("Enter order data: ");
@@ -32,6 +33,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioProposto
 
             for (int i = 0; i < qntItems; i++)
             {
+                // O laço ainda precisa preencher os produtos e associar os itens a um pedido.
                 Product product = new Product();
             }
 

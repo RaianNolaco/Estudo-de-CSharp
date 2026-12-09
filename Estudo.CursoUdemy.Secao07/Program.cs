@@ -29,6 +29,7 @@ namespace Estudo.CursoUdemy.Secao7
                 //TimeSpan_I.Executar();
                 //ExecDateTime_II.Executar();
                 //ExecTimeSpan_II.Executar();
+                // A chamada ativa demonstra fuso horário e conversões de DateTime.
                 ExecDateTimeKind.Executar();
 
                 //============ Exercicios ============//

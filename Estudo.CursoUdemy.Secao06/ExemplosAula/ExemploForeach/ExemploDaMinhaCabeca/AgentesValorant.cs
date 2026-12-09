@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploForeach
 {
     class AgentesValorant
     {
+        // Os dados de cada agente são agrupados em um objeto para cadastro e pesquisa.
         public string Nome { get; set; }
         public string Classe { get; set; }
         public string Nacionalidade { get; set; }

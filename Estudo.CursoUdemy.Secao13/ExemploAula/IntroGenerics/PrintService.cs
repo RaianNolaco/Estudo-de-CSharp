@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.IntroGenerics
 {
     public class PrintService
     {
+        // A versão original usa um vetor de inteiros com dez posições e _count controla as ocupadas.
         private int[] _values = new int[10];
         private int _count = 0;
         public void addValue(int valor)

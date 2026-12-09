@@ -32,6 +32,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_01
 
 
             Departament dep = new Departament(departament);
+            // O trabalhador recebe o departamento e acumula seus contratos durante a leitura.
             Worker worker = new Worker(name, level, salary, dep);
 
             for (int i = 1; i <= qntContracts; i++)
@@ -55,6 +56,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_01
             string seach = Console.ReadLine();
             //DateTime search = Convert.ToDateTime(Console.ReadLine());
 
+            // O texto no formato mês/ano é separado para filtrar os contratos.
             int month = Convert.ToInt32(seach.Substring(0, 2));
             int year = Convert.ToInt32(seach.Substring(3));
 

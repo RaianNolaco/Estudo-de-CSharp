@@ -25,6 +25,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos
             y.B = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
             y.C = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
 
+            // Cada objeto calcula a própria área usando os lados que armazena.
             double areaX = x.Area();
             double areaY = y.Area();
 

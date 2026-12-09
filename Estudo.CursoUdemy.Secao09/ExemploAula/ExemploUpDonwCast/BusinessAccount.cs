@@ -15,6 +15,7 @@
             LoanLimit = loanLimit;
         }
         
+        // O empréstimo fica disponível quando a referência é do tipo BusinessAccount.
         public void loan(double amount)
         {
             if (amount <= LoanLimit)

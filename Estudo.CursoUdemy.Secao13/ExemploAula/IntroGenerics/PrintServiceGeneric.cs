@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.IntroGenerics
 {
     public class PrintServiceGeneric<T>
     {
+        // T representa o tipo escolhido ao criar o serviço. O vetor tem capacidade para dez valores.
         private T[] _values = new T[10];
         private int _count = 0;
         public T info { get; set; }
@@ -22,6 +23,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.IntroGenerics
 
         public void first()
         {
+            // O primeiro elemento só está disponível quando ao menos um valor foi adicionado.
             if (_count == 0)
                 throw new InvalidOperationException("Print service is empty");
 

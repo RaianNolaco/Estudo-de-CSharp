@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploParms
 {
     class CalcErrada
     {
+        // Cada sobrecarga atende a uma quantidade fixa de argumentos.
         public static double Soma(double n1, double n2)
         {
             return n1 + n2;

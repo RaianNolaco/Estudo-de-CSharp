@@ -26,6 +26,7 @@ namespace Estudo.CursoUdemy.POO_2.ExerciciosPropostos
             string resp = Console.ReadLine();
 
 
+            // A escolha do usuário define qual sobrecarga do construtor será usada.
             if (resp == "S" || resp == "s")
             {
                 Console.Write("Digite o valor que deseja depositar: ");
@@ -41,6 +42,7 @@ namespace Estudo.CursoUdemy.POO_2.ExerciciosPropostos
             Console.WriteLine("\nDados da conta:\n" + c1);
 
             Console.Write("\nDigite o valor que deseja depositar: ");
+            // O saldo muda pelos métodos da conta durante o depósito e o saque.
             c1.Depositar(double.Parse(Console.ReadLine(),CultureInfo.InvariantCulture));
             Console.WriteLine("Dados atualizados: " + c1);
 

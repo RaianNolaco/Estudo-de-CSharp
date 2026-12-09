@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploList
     {
         public static void Executar()
         {
+            // Uma lista começa vazia ou com valores iniciais e pode crescer.
             List<string> list = new List<string>();
 
             List<string> nomes = new List<string> {"Chamber","Reyna","Kay/o"};

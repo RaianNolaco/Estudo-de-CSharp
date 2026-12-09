@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.DEMOLinqComLambda
         public int ID { get; set; }
         public string Name { get; set; }
         public double Price { get; set; }
+        // A categoria é uma referência usada nos filtros e agrupamentos da consulta.
         public Category Category { get; set; }
 
         public override string ToString()

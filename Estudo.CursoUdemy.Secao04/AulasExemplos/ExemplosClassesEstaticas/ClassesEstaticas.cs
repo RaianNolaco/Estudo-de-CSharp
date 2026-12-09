@@ -17,6 +17,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemplosClassesEstaticas
             Console.Write("Entre com o valor do raio: ");
             double raio = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
 
+            // A chamada usa diretamente o nome da classe que oferece os métodos estáticos.
             double circ = Calculadora.Circunferecia(raio);
             double volume = Calculadora.Volume(raio);
 
@@ -38,6 +39,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemplosClassesEstaticas
             Console.WriteLine("Valor de PI: " + PI.ToString("F2",CultureInfo.InvariantCulture));
         }
 
+        // Nesta versão, os métodos estáticos ficam na própria classe do exemplo.
         static double Circunferecia(double r){
             return 2.0 * PI * r;
         }

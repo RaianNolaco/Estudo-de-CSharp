@@ -20,11 +20,13 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.MultCastDelegateAula
 
             BinaryNumericOperation op = CalculationService.ShowMax;
             // BinaryNumericOperation op = new BinaryNumericOperation(CalculationService.ShowMax);
+            // += inclui métodos que serão chamados na ordem em que foram registrados.
             op += CalculationService.ShowMin;
             op += CalculationService.ShowSum;
 
             op(a, b);
 
+            // -= tira a operação de soma das próximas chamadas do delegate.
             op -= CalculationService.ShowSum;
             op(a, b);
 

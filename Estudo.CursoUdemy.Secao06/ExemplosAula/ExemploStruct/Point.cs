@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace Estudo.CursoUdemy.Secao6.Struct
 {
+    // Point é um tipo por valor. Ao atribuí-lo a outra variável, suas coordenadas são copiadas.
     struct Point
     {
         public double X, Y;

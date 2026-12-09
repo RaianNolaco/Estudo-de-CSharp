@@ -7,6 +7,7 @@ using System.Transactions;
 
 namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploUpDonwCast
 {
+    // Account é o tipo base comum dos diferentes tipos de conta.
     public class Account
     {
         public int Number { get; protected set; }

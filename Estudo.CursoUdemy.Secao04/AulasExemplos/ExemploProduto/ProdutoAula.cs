@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto
 {
     class ProdutoAula
     {
+        // Preenche os campos do objeto recebido com os dados do console.
         public static void pedirDadosproduto(Produto p)
         {
             Console.WriteLine("Entre com os dados do prouto: ");
@@ -24,6 +25,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto
             p.Quantidade = Convert.ToInt32(Console.ReadLine());
         } 
 
+        // A aula usa os campos preenchidos para calcular o valor em estoque.
         public static void produtoAula42()
         {
             Produto p = new Produto();
@@ -35,6 +37,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto
 
         }
 
+        // A exibição chama explicitamente o ToString definido em Produto.
         public static void produtoAula43()
         {
             Produto p = new Produto();
@@ -45,6 +48,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto
             Console.WriteLine(p.ToString());
         }
 
+        // Cada movimentação atualiza o mesmo produto e o valor do estoque exibido.
         public static void produtoAula44()
         {
             Produto p = new Produto();

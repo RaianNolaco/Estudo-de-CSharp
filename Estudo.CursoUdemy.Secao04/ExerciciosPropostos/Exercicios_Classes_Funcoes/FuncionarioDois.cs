@@ -17,6 +17,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
             return SalarioBruto - Imposto;
         }
 
+        // O percentual de reajuste incide sobre o salário bruto.
         public void AumentarSalario(double poncentagem)
         {
             SalarioBruto += SalarioBruto * (poncentagem / 100);

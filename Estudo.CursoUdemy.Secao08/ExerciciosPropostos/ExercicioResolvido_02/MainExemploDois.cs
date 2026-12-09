@@ -23,6 +23,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_02
                 12
             );
 
+            // Os comentários são associados à primeira publicação. A segunda recebe sua própria lista.
             p1.AddComment(c1);
             p1.AddComment(c2);
 

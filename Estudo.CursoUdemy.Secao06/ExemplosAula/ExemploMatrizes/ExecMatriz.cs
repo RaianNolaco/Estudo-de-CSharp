@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploMatrizes
     {
         public static void Executar()
         {
+            // A matriz tem duas linhas e três colunas. Length conta todas as seis posições.
             double[,] mat = new double[2, 3];
 
             Console.WriteLine("Usando mat.Length: "+mat.Length);

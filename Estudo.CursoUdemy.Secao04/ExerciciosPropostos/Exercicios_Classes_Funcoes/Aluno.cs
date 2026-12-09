@@ -15,10 +15,12 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
         public double TerceiraNota;
 
 
+        // A nota final soma os valores dos três períodos.
         public double NotaFinal(){
             return PrimeiraNota + SegundaNota + TerceiraNota;
         }
 
+        // A comparação com a nota mínima determina o resultado mostrado no console.
         public void ValidarNota()
         {
             if (NotaFinal() > 60)

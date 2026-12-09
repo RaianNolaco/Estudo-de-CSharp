@@ -19,4 +19,5 @@ Console.WriteLine("Hello, World!");
 //AulaFunc.executar();
 //LinqAula.executar();
 //DEMOLinqComLambda.executar();
+// O ponto de entrada executa a consulta de preços sobre um arquivo informado no console.
 ExercicioLerCSV.executar();

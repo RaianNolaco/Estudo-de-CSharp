@@ -9,6 +9,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploForeach
     class ValorantCRUD
     {
        
+        // As 13 posições guardam referências. Cada posição começa com null.
         static AgentesValorant[] agentes = new AgentesValorant[13];
         public static void Cadastro()
         {
@@ -27,6 +28,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploForeach
             {
                 Console.Write("Digite o numero do agente: ");
                 int numero = int.Parse(Console.ReadLine());
+                // Para gravar os campos, esta posição teria de receber uma instância primeiro.
                 agentes[numero].Numero = numero;
 
                 Console.Write("Digite o nome do agente: ");
@@ -79,6 +81,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploForeach
             Console.WriteLine("Por que filtro você ira pesquisar?\n1 - Sexo\n2 - Classe\n3 - Nacionalidade\n4 - Nome");
             int pesquisa = int.Parse(Console.ReadLine());
 
+            // Cada opção escolhe uma propriedade para comparar durante o foreach.
             switch (pesquisa)
             {
                 case 1:

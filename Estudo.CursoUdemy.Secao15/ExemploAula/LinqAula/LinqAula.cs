@@ -22,6 +22,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.LinqAula
                               where numero <= 3
                               select numero;
 
+            // Where seleciona os números ímpares e Select multiplica cada resultado por cinco.
             var resultFluent_2 = numeros
                 .Where(a => a % 2 != 0 )
                 .Select(a => a * 5);
@@ -34,6 +35,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.LinqAula
             //Executar a query
 
             Console.WriteLine("====================================");
+            // ToList executa a consulta e guarda os resultados em uma lista.
             resultSQL_1.ToList().ForEach(Console.WriteLine);
 
             Console.WriteLine("====================================");
@@ -53,7 +55,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.LinqAula
             Console.WriteLine("====================================");
             foreach (var nome in nomesComC)
             {
-                Console.WriteLine(nome); // Saída: Carlos, Daniela
+                Console.WriteLine(nome); // Saída: Carlos
             }
 
         }

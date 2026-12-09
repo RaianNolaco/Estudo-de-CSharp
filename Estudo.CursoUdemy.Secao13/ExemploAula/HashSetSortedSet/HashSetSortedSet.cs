@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashSetSortedSet
     {
         public static void executar()
         {
+            // HashSet guarda elementos únicos. Adicionar um valor repetido mantém uma única entrada.
             HashSet<string> set = new HashSet<string>();
             set.Add("TV");
             set.Add("Notebook");
@@ -24,18 +25,22 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashSetSortedSet
             }
 
 
+            // SortedSet também evita duplicatas e percorre os valores em ordem.
             SortedSet<int> a = new SortedSet<int>() { 0, 2, 4, 5, 6, 8, 10 };
             SortedSet<int> b = new SortedSet<int>() { 5, 6, 7, 8, 9, 10 };
             //union
             SortedSet<int> c = new SortedSet<int>(a);
+            // A união acrescenta à cópia os elementos de b.
             c.UnionWith(b);
             printCollection(c);
             //intersection
             SortedSet<int> d = new SortedSet<int>(a);
+            // A interseção mantém na cópia apenas os elementos em comum com b.
             d.IntersectWith(b);
             printCollection(d);
             //difference
             SortedSet<int> e = new SortedSet<int>(a);
+            // A diferença remove da cópia os valores encontrados em b.
             e.ExceptWith(b);
             printCollection(e);
 
@@ -48,6 +53,7 @@ namespace Estudo.CursoUdemy.Secao13.ExemploAula.HashSetSortedSet
             var hm = eita.Intersect(alo);
             printCollection(hm);
 
+            // All confirma se cada elemento da segunda lista também existe na primeira.
             bool possuiTodos = alo.All(x => eita.Contains(x));
             Console.WriteLine(possuiTodos);          
             

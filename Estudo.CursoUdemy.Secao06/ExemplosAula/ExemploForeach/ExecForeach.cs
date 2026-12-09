@@ -12,6 +12,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploForeach
         {
             string[] vect = new string[] { "Viper", "Chamber", "Raze" };
 
+            // O foreach entrega um elemento por vez, na ordem em que aparece no vetor.
             foreach (string i in vect)
             {
                 Console.WriteLine(i);

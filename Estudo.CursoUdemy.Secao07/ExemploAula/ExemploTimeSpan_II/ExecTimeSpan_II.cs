@@ -23,6 +23,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploTimeSpan_II
 
             Console.WriteLine("\n================================================\n");
 
+            // Days, Hours e Minutes trazem componentes da duração. TotalHours traz tudo em horas.
             TimeSpan t4 = new TimeSpan(2, 3, 5, 7, 11);
             
             Console.WriteLine("Time span: " + t4);
@@ -47,6 +48,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploTimeSpan_II
             TimeSpan calcT1 = new TimeSpan(1,30,10);
             TimeSpan calcT2 = new TimeSpan(0,10,5);
 
+            // As operações retornam novas durações e preservam os valores originais.
             TimeSpan soma = calcT1.Add(calcT2);
             TimeSpan subtracao = calcT1.Subtract(calcT2);
             TimeSpan multiplicacao = calcT2.Multiply(2.0);

@@ -12,6 +12,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExerciciosVetores
         public string HospedeEmail { get; set; }
         public int NumeroQuarto { get; set; }
 
+        // A exibição reúne número do quarto, nome e e-mail da reserva.
         public override string ToString()
         {
             return $"{NumeroQuarto}: {HospedeNome} ,{HospedeEmail}";

@@ -12,6 +12,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_02.Ent
         public string Title { get; set; }
         public string Content { get; set; }
         public int Likes { get; set; }
+        // Cada publicação pode ter vários comentários em sua própria lista.
         public List<Comment> Comments { get; set; } = new List<Comment>();
 
         public Post() { }
@@ -37,6 +38,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioResolvido_02.Ent
 
         public override string ToString()
         {
+            // O StringBuilder monta o texto da publicação seguido pelos comentários.
             StringBuilder sb = new StringBuilder();
 
             sb.AppendLine(Title);

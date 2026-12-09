@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
     public class ExecultorExercicios
     {
     
+       // Compara as idades armazenadas em dois objetos Pessoa.
        public static void Pessoa()
         {
             Pessoa primeira = new Pessoa();
@@ -43,6 +44,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
             Console.WriteLine($"Pessoa mais velha:{maisVelha}");
         }
     
+        // Cada objeto guarda o salário usado no cálculo da média.
         public static void Funcionario()
         {
             Funcionario funcionario1 = new Funcionario();
@@ -69,6 +71,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
 
         }
 
+        // Lê as dimensões e usa os métodos do objeto para obter as medidas.
         public static void Retangulo()
         {
             Retangulo r = new Retangulo();
@@ -86,6 +89,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
 
         }
 
+        // Simula um reajuste e exibe o salário líquido do funcionário.
         public static void FuncionarioDois()
         {
             FuncionarioDois funcionario = new FuncionarioDois();
@@ -107,6 +111,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
             Console.WriteLine("\nDados Atualizados: " + funcionario);
         }
 
+        // O objeto reúne as notas e decide a aprovação pela soma.
         public static void Aluno()
         {
             Aluno aluno = new Aluno();
@@ -123,6 +128,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
             aluno.ValidarNota();
         }
 
+        // A conversão usa a cotação e a quantidade informadas no console.
         public static void ConversorMoeda()
         {
 

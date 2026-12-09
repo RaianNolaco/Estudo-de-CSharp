@@ -14,4 +14,5 @@ using Estudo.CursoUdemy.Secao13.ExercicioProposto;
 //HashSetSortedSet.executar();
 //ExercicioPropostoConjuntos.executar();
 //DictionaryESortedDictionary.executar();
+// A chamada ativa lê um arquivo e acumula os votos por candidato.
 ExercicioPropostaDictionary.executar();

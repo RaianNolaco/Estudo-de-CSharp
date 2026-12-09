@@ -16,6 +16,7 @@ namespace Estudo.CursoUdemy.Secao6.Struct
             p.Y = 30;
             Console.WriteLine(p);
 
+            // new Point() inicializa os campos numéricos da estrutura com zero.
             p = new Point();
             Console.WriteLine(p);
         }

@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.ActionAula
     public class ProdutoAction
     {
         public string Nome;
+        // A aula usa este campo para demonstrar uma Action que modifica cada produto.
         public double Preco;
         public int Quantidade;
 

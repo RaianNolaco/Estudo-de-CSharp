@@ -26,11 +26,13 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploMatrizes
                     int n = int.Parse(linha[i2]);
                     mat[i, i2] = n;
 
+                    // Na diagonal principal, os índices da linha e da coluna são iguais.
                     if(i == i2)
                     {
                         diagonal.Add(n);
                     }
 
+                    // A contagem inclui negativos em qualquer posição da matriz.
                     if(n < 0)
                     {
                         negativos++;

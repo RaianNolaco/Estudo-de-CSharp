@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioProposto.Entitie
         public DateTime Moment { get; set; } = DateTime.Now;
         public OrderStatus Status { get; set; }
         public Client Client { get; set; }
+        // Os métodos pressupõem uma lista inicializada, etapa pendente no fluxo do exercício.
         public List<OrderItem> Items { get; set; }
 
         public Order(OrderStatus status, Client client)
@@ -32,6 +33,7 @@ namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioProposto.Entitie
         public double total()
         {
             double total = 0;
+            // O total do pedido soma os subtotais calculados pelos itens.
             foreach (OrderItem item in Items)
             {
                 total += item.subTotal();

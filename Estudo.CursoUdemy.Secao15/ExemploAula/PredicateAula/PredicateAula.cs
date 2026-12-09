@@ -27,6 +27,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.PredicateAula
 
             Console.WriteLine("\n-----------Produtos com preço abaixo de 100---------------");
             //produtosList.RemoveAll(x => x.Preco >= 100);// => Predicate
+            // RemoveAll remove da própria lista os produtos para os quais o teste devolve true.
             produtosList.RemoveAll(validaPreco);// => Predicate
             produtosList.ForEach(Console.WriteLine); // => Action
 
@@ -40,6 +41,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.PredicateAula
 
         public static bool ProdutosComQuantidadeBaixa(Produto p)
         {
+            // Estoque baixo inclui quantidades de até dez unidades.
             return p.Quantidade <= 10;
         }
     }

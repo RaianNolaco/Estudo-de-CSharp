@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTime
     {
         public static void Executar()
         {
+            // Now usa o relógio local. Today começa à meia-noite e UtcNow usa UTC.
             DateTime d1 = DateTime.Now;
             Console.WriteLine("d1 :"+d1);
             Console.WriteLine("d1 ticks :"+d1.Ticks);
@@ -24,10 +25,12 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTime
             DateTime d7 = DateTime.UtcNow;
 
 
+            // Parse interpreta o texto usando a cultura atual na ausência de uma cultura informada.
             DateTime d8 = DateTime.Parse("2002-11-11");
             DateTime d9 = DateTime.Parse("2002-11-11 13:05:58");
             DateTime d10 = DateTime.Parse("11/11/2002");
             DateTime d11 = DateTime.Parse("11/11/2002 13:05:58");
+            // ParseExact exige que a entrada corresponda ao formato indicado.
             DateTime d12 = DateTime.ParseExact("2002-11-11", "yyyy-MM-dd",CultureInfo.InvariantCulture);
             DateTime d13 = DateTime.ParseExact("11/11/2002 13:05:58", "dd/MM/yyyy HH:mm:ss", CultureInfo.InvariantCulture);
 

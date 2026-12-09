@@ -10,6 +10,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTimeKind
     {
         public static void Executar()
         {
+            // Kind identifica a data como local, UTC ou sem especificação de fuso.
             DateTime d1 = new DateTime(2000,8,15,13,5,58, DateTimeKind.Local);
             DateTime d2 = new DateTime(2000, 8, 15, 13, 5, 58, DateTimeKind.Utc);
             DateTime d3 = new DateTime(2000, 8, 15, 13, 5, 58);
@@ -42,6 +43,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTimeKind
             Console.WriteLine("FALANDO SOBRE O PADRÃO ISO 8601\n");
 
             DateTime d4 = DateTime.Parse("2000-08-15 13:05:58");
+            // O sufixo Z indica UTC. Nesta chamada, Parse converte o resultado para o horário local.
             DateTime d5 = DateTime.Parse("2000-08-15T13:05:58Z");
 
 
@@ -66,6 +68,7 @@ namespace Estudo.CursoUdemy.Secao7.ExemploAula.ExemploDateTimeKind
             Console.WriteLine("\n============================\n");
 
 
+            // Um Z literal no formato apenas rotula a saída. Converta para UTC antes de formatar. Aqui d2 já está em UTC.
             Console.WriteLine(d2.ToString("yyyy-MM-ddTHH:mm:ssZ") + "(Forma errada)");
             Console.WriteLine(d2.ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ") + "(Forma certa)");
 

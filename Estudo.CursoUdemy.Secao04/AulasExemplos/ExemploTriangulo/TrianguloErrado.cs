@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos
         {
 
             Console.WriteLine("Digite as medidos de um triangulo: ");
+            // A versão inicial representa os lados dos dois triângulos em seis variáveis.
             double xA = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
             double xB = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
             double xC = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
@@ -25,6 +26,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos
             double xP = (xA + xB + xC) / 2;
             double yP = (yA + yB + yC) / 2;
 
+            // A mesma fórmula é escrita para x e y, o que motiva extrair um método.
             double areaX = Math.Sqrt(xP * (xP - xA) * (xP - xB) * (xP - xC));
             double areaY = Math.Sqrt(yP * (yP - yA) * (yP - yB) * (yP - yC));
 

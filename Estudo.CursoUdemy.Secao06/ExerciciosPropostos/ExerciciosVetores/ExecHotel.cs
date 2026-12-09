@@ -13,6 +13,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExerciciosVetores
             Console.Write("\nDigite a quantidade de quartos que irão ser reservcados: ");
             int qnt = int.Parse(Console.ReadLine());
 
+            // O número do quarto é o próprio índice do vetor de reservas.
             Quartos[] hospedes = new Quartos[10];
 
             for (int i = 1; i <= qnt; i++)
@@ -39,6 +40,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.ExerciciosVetores
                     Console.WriteLine("Digite apenas numeros de 0 a 9");
                 }
            
+                // Atribuir novamente ao mesmo índice substitui a reserva anterior.
                 hospedes[quarto] = new Quartos { HospedeNome = nome, HospedeEmail = email, NumeroQuarto = quarto };
             }
 

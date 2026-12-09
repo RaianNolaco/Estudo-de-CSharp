@@ -26,8 +26,10 @@ namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploSobreposicaoEtc
             Balance += Balance * InterestRate;
         }
 
+        // override fornece uma implementação de saque específica para SavingsAccout.
         public override void Withdraw(double amount)
         {
+            // A poupança reaproveita o saque da conta base e depois desconta mais 2.
             base.Withdraw(amount);
             Balance -= 2;
         }

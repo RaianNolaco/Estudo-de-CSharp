@@ -11,10 +11,12 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploNullable_
         public static void Executar()
         {
             //double n1 = null;
+            // Nullable<double> e double? representam um número que também pode ser null.
             Nullable<double> n1 = null;
 
             double? n2 = 10.30;
 
+            // GetValueOrDefault devolve zero para double? sem valor. HasValue indica se há valor.
             Console.WriteLine(n1.GetValueOrDefault());
             Console.WriteLine(n2.GetValueOrDefault());
 
@@ -35,6 +37,7 @@ namespace Estudo.CursoUdemy.Secao6.ExemplosAula.ExemploNullable_
             double? x = null;
             double? y = 10;
 
+            // O operador ?? usa o valor da direita quando o da esquerda é nulo.
             double a = x ?? 5;
             double b = y ?? 30;
 

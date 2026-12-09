@@ -8,6 +8,7 @@ namespace Estudo.CursoUdemy.Secao15.ExemploAula.DelegateAula
 {
     public class CalculationService
     {
+        // Max e Sum retornam double. As versões Show escrevem o resultado e retornam void.
         public static double Max(double x, double y)
         {
             return (x > y) ? x : y;

@@ -8,10 +8,12 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto.Classe
         public double Preco;
         public int Quantidade;
 
+        // O valor do estoque é o preço unitário multiplicado pela quantidade atual.
         public double ValorTotalEmEstoque(){
             return Preco * Quantidade;
         }
 
+        // Define a representação do produto usada ao exibi-lo no console.
         public override string ToString()
         {
             return Nome
@@ -22,6 +24,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos.ExemploProduto.Classe
              
         }
 
+        // Os métodos de entrada e saída alteram a quantidade desta instância.
         public void AdicionarProduto(int quantidade)
         {
             Quantidade += quantidade;

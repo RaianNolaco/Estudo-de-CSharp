@@ -16,6 +16,7 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.exercicioMatrizes
             Console.Write("Digite a ordem Y da sua matriz: ");
             int y = int.Parse(Console.ReadLine());
 
+            // O primeiro índice é a linha e o segundo é a coluna.
             int[,] mat = new int[x, y];
 
             Console.WriteLine();
@@ -49,10 +50,12 @@ namespace Estudo.CursoUdemy.Secao6.ExerciciosPropostos.exercicioMatrizes
             {
                 for (int j = 0; j < y; j++)
                 {
+                    // A busca visita todas as células e trata cada ocorrência do número.
                     if (mat[i, j] == n1)
                     {
                         Console.WriteLine($"-----------\n" +
                                           $"Posição: {i},{j}");
+                        // As condições verificam os limites antes de acessar os vizinhos.
                         if (i > 0)
                         {
                             Console.WriteLine("Cima: " + mat[i - 1, j]);

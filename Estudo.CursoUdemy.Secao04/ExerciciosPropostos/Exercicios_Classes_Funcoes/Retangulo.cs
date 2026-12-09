@@ -23,6 +23,7 @@ namespace Estudo.CursoUdemy.POO_1.ExerciciosPropostos
 
         public double Diagonal()
         {
+            // A diagonal é a hipotenusa do triângulo formado pela largura e pela altura.
             double potencias = Math.Pow(Largura, 2) + Math.Pow(Altura, 2);
             return Math.Sqrt(potencias);
         }

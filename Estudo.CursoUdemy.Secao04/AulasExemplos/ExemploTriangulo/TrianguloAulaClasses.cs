@@ -11,6 +11,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos
     {
        public static void TrianguAula39Classes()
         {
+            // Cada chamada a new cria um objeto que agrupa os três lados de um triângulo.
             Triangulo x = new Triangulo();
             Triangulo y = new Triangulo();
 
@@ -26,6 +27,7 @@ namespace Estudo.CursoUdemy.POO_1.AulasExemplos
             y.B = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
             y.C = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
 
+            // Nesta etapa, o cálculo das áreas ainda fica no método que lê os dados.
             double xP = (x.A + x.B + x.C) / 2;
             double yP = (y.A + y.B + y.C) / 2;
 

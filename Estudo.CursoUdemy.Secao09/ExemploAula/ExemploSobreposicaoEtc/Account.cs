@@ -22,6 +22,7 @@ namespace Estudo.CursoUdemy.Secao10.ExemploAula.ExemploSobreposicaoEtc
             Balance = balance;
         }
 
+        // virtual permite que uma classe derivada personalize a regra de saque.
         public virtual void Withdraw(double amount)
         {
             Balance -= amount + 5.0;

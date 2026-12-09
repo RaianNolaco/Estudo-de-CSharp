@@ -11,6 +11,7 @@ while (true)
 
     //ExecEnumeracao.executar();
     //MainExemploUm.Executar();
+    // A chamada ativa exemplifica a composição entre publicações e comentários.
     MainExemploDois.Executar();
     
 

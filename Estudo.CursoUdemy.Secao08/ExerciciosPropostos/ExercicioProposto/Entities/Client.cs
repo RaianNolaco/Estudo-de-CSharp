@@ -1,5 +1,6 @@
 ﻿namespace Estudo.CursoUdemy.Secao9.ExerciciosPropostos.ExercicioProposto.Entities
 {
+    // O pedido referencia um cliente com nome, e-mail e data de nascimento.
     public class Client
     {
         public string Name { get; set; }

@@ -3,4 +3,5 @@
 
 using Estudo.CursoUdemy.Secao12.ExemploAula;
 
+// A aula ordena pelo salário os funcionários carregados do arquivo.
 InterfaceIComparable.executar();
