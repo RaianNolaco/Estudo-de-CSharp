@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/GestaoEscolar.Web.Api/">
+    <Project Path="GestaoEscolar.Web.Api/GestaoEscolar.Web.Api.App/GestaoEscolar.Web.Api.App.csproj" />
+    <Project Path="GestaoEscolar.Web.Api/GestaoEscolar.Web.Api.Model/GestaoEscolar.Web.Api.Model.csproj" />
+    <Project Path="GestaoEscolar.Web.Api/GestaoEscolar.Web.Api.Repository/GestaoEscolar.Web.Api.Repository.csproj" />
+    <Project Path="GestaoEscolar.Web.Api/GestaoEscolar.Web.Api.Service/GestaoEscolar.Web.Api.Service.csproj" />
+  </Folder>
+</Solution>
