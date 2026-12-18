@@ -7,10 +7,10 @@ namespace GestaoEscolar.Web.Api.Repository
 {
     public class GestaoEscolarDB
     {
-        public List<Aluno> Alunos { get; set; }
-        public List<Disciplina> Disciplinas { get; set; }
-        public List<AlunoDisciplina> AlunoDisciplinas { get; set; }
-        public List<Turma> Turmas { get; set; }
+        public List<Aluno> Alunos { get; private set; }
+        public List<Disciplina> Disciplinas { get; private set; }
+        public List<AlunoDisciplina> AlunoDisciplinas { get; private set; }
+        public List<Turma> Turmas { get; private set; }
 
         public GestaoEscolarDB()
         {

@@ -1,0 +1,5 @@
+{
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.enablePreviewFromCodeNavigation": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true
+}
